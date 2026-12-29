@@ -19,7 +19,7 @@ Read this first in a new chat for the next sprint.
 ## Next sprint tickets (created by vr 24)
 - PFDAS-15360, PFDAS-15361, PFDAS-15362, PFDAS-15363. Paste their titles and descriptions into the new chat.
 
-## Open threads from Vladimir (Teams, Dec 23-24)
+## Open threads from VR (Teams, Dec 23-24)
 - He asked Murtaza to pick a preferred AI initiative. Options: Climate codebase analysis and docs; MCP for SQL changes and Oracle; AI analysis of Airflow logs in S3; AI PR reviews; AI board for PF agents; skill marketplace on MCP for PF devs; AI SDLC for PF devs (lcycle-like, PF-specific). Check whether the 4 tickets supersede this.
 - Dev AI adoption ideas he raised: TDD / spec-driven instructions, React skill using Chrome DevTools MCP + Lighthouse metrics, goose CLI, "Ralph loop".
 - Skill marketplace / MCP server serving versioned skills: future direction, not committed.
