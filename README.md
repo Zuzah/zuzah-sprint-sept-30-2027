@@ -6,7 +6,7 @@ Sprint plan for 09-2026
 Read this first in a new chat for the next sprint.
 
 ## Context
-- Engineer: Murtaza Hasni (Fitch Ratings, PF team, Toronto). Lead: VR.
+- Engineer: Murtaza Hasni (frating, PF team, Toronto). Lead: VR.
 - Finished sprint: PFDAS-15299 / PFDAS-15301, Copilot instructions in 8 PF repos, registry check, shared skills in Fitch-Ratings/PF-AI.
 - Full working guide: Claude Docs "PFDAS-15299 guide: ship the ticket, learn as you go".
 
